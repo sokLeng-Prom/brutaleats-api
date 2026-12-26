@@ -33,4 +33,4 @@ try {
 }
 
 app.use('/api/restaurants', RestaurantRoute);
-app.use('api/menu-items', MenuItemRoute);
+app.use('/api/menu-items', MenuItemRoute);
