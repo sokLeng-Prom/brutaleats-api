@@ -2,6 +2,7 @@
 // See Part 2 (Data models) on the assignment page.
 
 import mongoose from "mongoose";
+import mongoosePaginate from "mongoose-paginate-v2";
 
 const MenuItemSchema = mongoose.Schema(
   {

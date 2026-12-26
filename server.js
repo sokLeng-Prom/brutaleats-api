@@ -3,6 +3,7 @@ import express from 'express';
 import cors from 'cors';
 import mongoose from 'mongoose';
 import RestaurantRoute from './routes/restaurantRoutes.js';
+import MenuItemRoute from './routes/menuItemRoutes.js';
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -32,3 +33,4 @@ try {
 }
 
 app.use('/api/restaurants', RestaurantRoute);
+app.use('api/menu-items', MenuItemRoute);
